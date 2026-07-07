@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+yolo/
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch weights / models
+*.pt
+*.pth
+
+# Large video files
+*.mp4
+*.avi
+*.mkv
+
+# Test/result images
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# OS specific files
+.DS_Store
+Thumbs.db
